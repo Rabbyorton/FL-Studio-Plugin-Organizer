@@ -32,7 +32,7 @@ Your original FL Studio Plugin Database is never modified — the organized vend
 
 ```
 FL-Studio-Plugin-Organizer/
-├── FLPLUGIN-ARRENGER.pyw   # Main application (CustomTkinter GUI + organizer logic)
+├── FLPLUGIN-ARRANGER.pyw   # Main application (CustomTkinter GUI + organizer logic)
 ├── Build.bat               # PyInstaller one-file build script
 ├── requirements.txt        # Python dependency: customtkinter
 ├── Screenshot (86).png     # Application screenshot
@@ -53,7 +53,7 @@ Build once (see below) or use a prebuilt executable: run **FL Studio Plugin Orga
 git clone https://github.com/Rabbyorton/FL-Studio-Plugin-Organizer.git
 cd FL-Studio-Plugin-Organizer
 pip install -r requirements.txt
-pythonw FLPLUGIN-ARRENGER.pyw
+pythonw FLPLUGIN-ARRANGER.pyw
 ```
 
 ### Build the executable
@@ -82,7 +82,7 @@ Public repository with a working application: scan, vendor-folder organization, 
 - Windows / FL Studio only — the tool works on FL Studio's Plugin Database format (`.fst` / `.nfo` / `.png`).
 - A fresh Plugin Manager scan inside FL Studio is required first, otherwise the database the app reads will be out of date.
 - The app copies files; it does not move or delete anything from the source database.
-- The main source file is currently named `FLPLUGIN-ARRENGER.pyw`; `Build.bat` references that exact filename, so rename both together if you rename one.
+- The main source file is `FLPLUGIN-ARRANGER.pyw`; `Build.bat` references that exact filename.
 
 ## License
 
