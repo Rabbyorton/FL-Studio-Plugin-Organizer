@@ -3,5 +3,5 @@ python -m PyInstaller ^
   --onefile ^
   --noconsole ^
   --name "FL Studio Plugin Organizer" ^
-  FLPLUGIN-ARRENGER.pyw
+  FLPLUGIN-ARRANGER.pyw
 pause
